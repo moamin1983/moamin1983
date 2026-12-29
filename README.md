@@ -1,16 +1,24 @@
-## Hi there 👋
+<p align="center">
+  <img src="banner.svg" alt="Mohamed Tawfik Amin - Senior PHP / Laravel / Magento 2 Engineer, Cairo, Egypt" width="100%" />
+</p>
 
-<!--
-**moamin1983/moamin1983** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img alt="PHP" src="https://img.shields.io/badge/PHP-334155?style=flat-square" />
+  <img alt="Laravel" src="https://img.shields.io/badge/Laravel-334155?style=flat-square" />
+  <img alt="Magento 2" src="https://img.shields.io/badge/Magento%202-334155?style=flat-square" />
+  <img alt="CakePHP" src="https://img.shields.io/badge/CakePHP-334155?style=flat-square" />
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-334155?style=flat-square" />
+  <img alt="Redis" src="https://img.shields.io/badge/Redis-334155?style=flat-square" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-334155?style=flat-square" />
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-334155?style=flat-square" />
+</p>
 
-Here are some ideas to get you started:
+| What I build | Selected work |
+| :--- | :--- |
+| **Laravel applications**<br/>Backend work, FilamentPHP admin panels, third-party integrations.<br/><br/>**Magento 2 / Adobe Commerce**<br/>Custom modules, checkout and payment integrations, upgrades.<br/><br/>**Test automation**<br/>Full-cycle browser-based automated testing for Magento stores. | **[AI Voice Reader for Paseo](https://github.com/moamin1983/paseo-ai-voice-reader)**<br/>A personal project: a native Paseo plugin for voice narration, reading-plan previews, and playback controls. |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://linkedin.com/in/zamaliphe"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-zamaliphe-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" /></a>
+  <br/><br/>
+  <sub>Available for remote contract or full-time work, from Cairo.</sub>
+</p>
